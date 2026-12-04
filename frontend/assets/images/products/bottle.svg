@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#FAF9F6"/>
+      <stop offset="100%" stop-color="#ECE9E2"/>
+    </radialGradient>
+    <linearGradient id="flask" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#222826"/>
+      <stop offset="30%" stop-color="#3E4945"/>
+      <stop offset="65%" stop-color="#29312E"/>
+      <stop offset="100%" stop-color="#171B19"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9A9A95"/>
+      <stop offset="40%" stop-color="#EDEDEA"/>
+      <stop offset="100%" stop-color="#787872"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <ellipse cx="200" cy="346" rx="68" ry="13" fill="url(#shadow)"/>
+  <!-- Carry loop -->
+  <path d="M180 86 C180 62, 220 62, 220 86" stroke="#2C2C2A" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <!-- Steel cap -->
+  <rect x="174" y="84" width="52" height="28" rx="4" fill="url(#steel)"/>
+  <!-- Neck -->
+  <rect x="178" y="112" width="44" height="10" fill="#B5B3AC"/>
+  <!-- Flask shoulders & body -->
+  <path d="M178 122 C164 134, 152 148, 152 166 L152 326 C152 338, 248 338, 248 326 L248 166 C248 148, 236 134, 222 122 Z" fill="url(#flask)"/>
+  <!-- Matte highlight -->
+  <line x1="168" y1="164" x2="168" y2="322" stroke="#5A6662" stroke-width="6" stroke-linecap="round" opacity="0.45"/>
+  <!-- Minimalist etched mark -->
+  <line x1="186" y1="296" x2="214" y2="296" stroke="#85918D" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="200" cy="284" r="4" stroke="#85918D" stroke-width="1.5"/>
+</svg>

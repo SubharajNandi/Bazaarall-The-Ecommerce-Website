@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#FAF9F6"/>
+      <stop offset="100%" stop-color="#ECE9E2"/>
+    </radialGradient>
+    <linearGradient id="band" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3A3A38"/>
+      <stop offset="50%" stop-color="#1D1D1C"/>
+      <stop offset="100%" stop-color="#111110"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A8A6A0"/>
+      <stop offset="45%" stop-color="#E2E0DA"/>
+      <stop offset="100%" stop-color="#7A7872"/>
+    </linearGradient>
+    <linearGradient id="cup" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2D2D2B"/>
+      <stop offset="100%" stop-color="#141413"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <ellipse cx="200" cy="336" rx="115" ry="18" fill="url(#shadow)"/>
+  <!-- Headband arch -->
+  <path d="M104 202 C104 106, 296 106, 296 202" stroke="url(#band)" stroke-width="22" stroke-linecap="round"/>
+  <path d="M116 184 C122 114, 278 114, 284 184" stroke="#2D2D2B" stroke-width="10" stroke-linecap="round"/>
+  <!-- Inner cushion highlight -->
+  <path d="M138 134 C172 112, 228 112, 262 134" stroke="#52524E" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  <!-- Metal sliders -->
+  <rect x="97" y="192" width="14" height="40" rx="4" fill="url(#metal)"/>
+  <rect x="289" y="192" width="14" height="40" rx="4" fill="url(#metal)"/>
+  <!-- Left earcup -->
+  <ellipse cx="132" cy="260" rx="22" ry="52" transform="rotate(-10 132 260)" fill="#181817"/>
+  <ellipse cx="114" cy="260" rx="26" ry="52" transform="rotate(-10 114 260)" fill="url(#cup)"/>
+  <ellipse cx="110" cy="260" rx="17" ry="38" transform="rotate(-10 110 260)" fill="#252523" stroke="#3E3E3B" stroke-width="1.5"/>
+  <path d="M98 228 C93 248, 95 272, 104 292" stroke="#585854" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  <!-- Right earcup -->
+  <ellipse cx="268" cy="260" rx="22" ry="52" transform="rotate(10 268 260)" fill="#181817"/>
+  <ellipse cx="286" cy="260" rx="26" ry="52" transform="rotate(10 286 260)" fill="url(#cup)"/>
+  <ellipse cx="290" cy="260" rx="17" ry="38" transform="rotate(10 290 260)" fill="#252523" stroke="#3E3E3B" stroke-width="1.5"/>
+  <!-- Accent LED & control dot -->
+  <circle cx="296" cy="285" r="2.5" fill="#C84B31"/>
+</svg>

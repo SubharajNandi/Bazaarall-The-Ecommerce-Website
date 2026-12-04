@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#FAF9F6"/>
+      <stop offset="100%" stop-color="#ECE9E2"/>
+    </radialGradient>
+    <linearGradient id="case" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#353532"/>
+      <stop offset="100%" stop-color="#1E1E1C"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <ellipse cx="200" cy="306" rx="146" ry="18" fill="url(#shadow)"/>
+  <!-- Keyboard chassis -->
+  <g transform="rotate(-12 200 205)">
+    <rect x="52" y="138" width="296" height="128" rx="12" fill="url(#case)" stroke="#484844" stroke-width="2"/>
+    <rect x="62" y="148" width="276" height="106" rx="7" fill="#151514"/>
+    <!-- Keycaps Row 1 -->
+    <rect x="68" y="154" width="16" height="15" rx="3" fill="#C84B31"/>
+    <rect x="88" y="154" width="16" height="15" rx="3" fill="#E8E5DD"/>
+    <rect x="108" y="154" width="16" height="15" rx="3" fill="#E8E5DD"/>
+    <rect x="128" y="154" width="16" height="15" rx="3" fill="#E8E5DD"/>
+    <rect x="148" y="154" width="16" height="15" rx="3" fill="#E8E5DD"/>
+    <rect x="172" y="154" width="16" height="15" rx="3" fill="#52524D"/>
+    <rect x="192" y="154" width="16" height="15" rx="3" fill="#52524D"/>
+    <rect x="212" y="154" width="16" height="15" rx="3" fill="#52524D"/>
+    <rect x="232" y="154" width="16" height="15" rx="3" fill="#52524D"/>
+    <rect x="256" y="154" width="16" height="15" rx="3" fill="#E8E5DD"/>
+    <rect x="276" y="154" width="16" height="15" rx="3" fill="#E8E5DD"/>
+    <rect x="296" y="154" width="16" height="15" rx="3" fill="#E8E5DD"/>
+    <rect x="316" y="154" width="16" height="15" rx="3" fill="#E8E5DD"/>
+    <!-- Row 2 -->
+    <rect x="68" y="174" width="22" height="15" rx="3" fill="#52524D"/>
+    <rect x="94" y="174" width="16" height="15" rx="3" fill="#F2EFE8"/>
+    <rect x="114" y="174" width="16" height="15" rx="3" fill="#F2EFE8"/>
+    <rect x="134" y="174" width="16" height="15" rx="3" fill="#F2EFE8"/>
+    <rect x="154" y="174" width="16" height="15" rx="3" fill="#F2EFE8"/>
+    <rect x="174" y="174" width="16" height="15" rx="3" fill="#F2EFE8"/>
+    <rect x="194" y="174" width="16" height="15" rx="3" fill="#F2EFE8"/>
+    <rect x="214" y="174" width="16" height="15" rx="3" fill="#F2EFE8"/>
+    <rect x="234" y="174" width="16" height="15" rx="3" fill="#F2EFE8"/>
+    <rect x="254" y="174" width="28" height="15" rx="3" fill="#52524D"/>
+    <rect x="292" y="174" width="18" height="15" rx="3" fill="#52524D"/>
+    <rect x="314" y="174" width="18" height="15" rx="3" fill="#52524D"/>
+    <!-- Row 3 -->
+    <rect x="68" y="194" width="28" height="15" rx="3" fill="#52524D"/>
+    <rect x="100" y="194" width="16" height="15" rx="3" fill="#F2EFE8"/>
+    <rect x="120" y="194" width="16" height="15" rx="3" fill="#F2EFE8"/>
+    <rect x="140" y="194" width="16" height="15" rx="3" fill="#F2EFE8"/>
+    <rect x="160" y="194" width="16" height="15" rx="3" fill="#F2EFE8"/>
+    <rect x="180" y="194" width="16" height="15" rx="3" fill="#F2EFE8"/>
+    <rect x="200" y="194" width="16" height="15" rx="3" fill="#F2EFE8"/>
+    <rect x="220" y="194" width="16" height="15" rx="3" fill="#F2EFE8"/>
+    <rect x="240" y="194" width="16" height="15" rx="3" fill="#F2EFE8"/>
+    <rect x="260" y="194" width="22" height="15" rx="3" fill="#C84B31"/>
+    <!-- Row 4 -->
+    <rect x="68" y="214" width="34" height="15" rx="3" fill="#52524D"/>
+    <rect x="106" y="214" width="16" height="15" rx="3" fill="#F2EFE8"/>
+    <rect x="126" y="214" width="16" height="15" rx="3" fill="#F2EFE8"/>
+    <rect x="146" y="214" width="16" height="15" rx="3" fill="#F2EFE8"/>
+    <rect x="166" y="214" width="16" height="15" rx="3" fill="#F2EFE8"/>
+    <rect x="186" y="214" width="16" height="15" rx="3" fill="#F2EFE8"/>
+    <rect x="206" y="214" width="16" height="15" rx="3" fill="#F2EFE8"/>
+    <rect x="226" y="214" width="16" height="15" rx="3" fill="#F2EFE8"/>
+    <rect x="246" y="214" width="36" height="15" rx="3" fill="#52524D"/>
+    <rect x="304" y="214" width="16" height="15" rx="3" fill="#E8E5DD"/>
+    <!-- Bottom row + spacebar -->
+    <rect x="68" y="234" width="22" height="15" rx="3" fill="#52524D"/>
+    <rect x="94" y="234" width="22" height="15" rx="3" fill="#52524D"/>
+    <rect x="120" y="234" width="102" height="15" rx="3" fill="#F2EFE8"/>
+    <rect x="226" y="234" width="22" height="15" rx="3" fill="#52524D"/>
+    <rect x="252" y="234" width="22" height="15" rx="3" fill="#52524D"/>
+    <rect x="288" y="234" width="14" height="15" rx="3" fill="#E8E5DD"/>
+    <rect x="305" y="234" width="14" height="15" rx="3" fill="#E8E5DD"/>
+    <rect x="322" y="234" width="14" height="15" rx="3" fill="#E8E5DD"/>
+  </g>
+</svg>

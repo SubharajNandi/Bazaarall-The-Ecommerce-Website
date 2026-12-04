@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Orders | Bazaarall</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/icons/bazaarall-logo.svg">
+
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/orders.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+    <a href="index.html" class="logo">Bazaarall</a>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="orders.html" class="active">Orders</a></li>
+        <li><a href="login.html">Login</a></li>
+    </ul>
+
+</nav>
+
+<!-- ORDERS PAGE -->
+
+<section class="orders-page">
+
+    <h1>My Orders</h1>
+
+    <div
+            id="ordersContainer"
+            class="orders-container"
+    >
+
+        <!-- Orders will be loaded dynamically -->
+
+        <div class="no-orders">
+
+            <h2>No Orders Yet</h2>
+
+            <p>
+                Start shopping and your orders
+                will appear here.
+            </p>
+
+            <a href="products.html">
+                Browse Products
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2026 Bazaarall Marketplace.
+        All Rights Reserved.
+    </p>
+
+</footer>
+
+<script src="../js/api.js"></script>
+<script src="../js/orders.js"></script>
+
+</body>
+
+</html>

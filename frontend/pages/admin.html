@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard | Bazaarall</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/icons/bazaarall-logo.svg">
+
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+    <a href="index.html" class="logo">Bazaarall Admin</a>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="orders.html">Orders</a></li>
+        <li><a href="login.html">Logout</a></li>
+    </ul>
+
+</nav>
+
+<!-- ADMIN PAGE -->
+
+<section class="admin-page">
+
+    <h1>Dashboard</h1>
+
+    <!-- STATS -->
+
+    <div class="stats-grid">
+
+        <div class="stat-card">
+            <h3>Total Products</h3>
+            <p id="totalProducts">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Total Orders</h3>
+            <p id="totalOrders">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Total Revenue</h3>
+            <p id="totalRevenue">₹0</p>
+        </div>
+
+    </div>
+
+    <!-- PRODUCT MANAGEMENT -->
+
+    <div class="admin-section">
+
+        <h2>Add Product</h2>
+
+        <form class="product-form">
+
+            <input
+                    type="text"
+                    placeholder="Product Name"
+                    required
+            >
+
+            <textarea
+                    placeholder="Product Description"
+                    required
+            ></textarea>
+
+            <input
+                    type="number"
+                    placeholder="Price"
+                    required
+            >
+
+            <input
+                    type="number"
+                    placeholder="Stock"
+                    required
+            >
+
+            <select required>
+                <option value="">
+                    Select Category
+                </option>
+                <option>
+                    Electronics
+                </option>
+                <option>
+                    Wearables
+                </option>
+                <option>
+                    Gaming
+                </option>
+                <option>
+                    Accessories
+                </option>
+            </select>
+
+            <button
+                    type="submit"
+                    class="submit-btn"
+            >
+                Add Product
+            </button>
+
+        </form>
+
+    </div>
+
+    <!-- ORDERS TABLE -->
+
+    <div class="admin-section">
+
+        <h2>Recent Orders</h2>
+
+        <div class="table-container">
+
+            <table class="admin-table">
+
+                <thead>
+
+                <tr>
+                    <th>Order ID</th>
+                    <th>Customer</th>
+                    <th>Total</th>
+                    <th>Status</th>
+                </tr>
+
+                </thead>
+
+                <tbody id="ordersTable">
+
+                <tr>
+                    <td colspan="4">
+                        Loading Orders...
+                    </td>
+                </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2026 Bazaarall Marketplace.
+        All Rights Reserved.
+    </p>
+
+</footer>
+
+<script src="../js/api.js"></script>
+<script src="../js/admin.js"></script>
+
+</body>
+
+</html>

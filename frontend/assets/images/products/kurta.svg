@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#FAF9F6"/>
+      <stop offset="100%" stop-color="#ECE9E2"/>
+    </radialGradient>
+    <linearGradient id="linen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DFD7C8"/>
+      <stop offset="55%" stop-color="#CFC4B0"/>
+      <stop offset="100%" stop-color="#BEB19B"/>
+    </linearGradient>
+    <linearGradient id="collar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EAE3D6"/>
+      <stop offset="100%" stop-color="#C8BC9F"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <ellipse cx="200" cy="342" rx="110" ry="15" fill="url(#shadow)"/>
+  <!-- Sleeves folded neatly behind -->
+  <path d="M126 112 L78 164 L96 270 L132 262 L132 140 Z" fill="#C4B8A2"/>
+  <path d="M274 112 L322 164 L304 270 L268 262 L268 140 Z" fill="#BBAE96"/>
+  <!-- Main kurta body -->
+  <path d="M126 108 Q158 96 200 96 Q242 96 274 108 L286 322 Q244 330 200 330 Q156 330 114 322 Z" fill="url(#linen)"/>
+  <!-- Subtle linen fold lines -->
+  <path d="M140 155 Q150 230 144 316" stroke="#B2A48B" stroke-width="1.2" opacity="0.5"/>
+  <path d="M260 155 Q250 230 256 316" stroke="#B2A48B" stroke-width="1.2" opacity="0.5"/>
+  <!-- Mandarin collar -->
+  <path d="M168 88 Q200 100 232 88 L236 108 Q200 120 164 108 Z" fill="url(#collar)" stroke="#B0A289" stroke-width="1"/>
+  <path d="M174 92 Q200 102 226 92" stroke="#8C7E66" stroke-width="1.5" opacity="0.4"/>
+  <!-- Placket -->
+  <rect x="192" y="109" width="16" height="92" rx="3" fill="#DDD4C3" stroke="#B8AA92" stroke-width="1"/>
+  <!-- Mother of pearl buttons -->
+  <circle cx="200" cy="126" r="3.2" fill="#FAF8F3" stroke="#A79982" stroke-width="0.9"/>
+  <circle cx="200" cy="150" r="3.2" fill="#FAF8F3" stroke="#A79982" stroke-width="0.9"/>
+  <circle cx="200" cy="174" r="3.2" fill="#FAF8F3" stroke="#A79982" stroke-width="0.9"/>
+  <!-- Side slits & hem stitch -->
+  <line x1="120" y1="316" x2="280" y2="316" stroke="#A6977D" stroke-width="1" stroke-dasharray="3 3"/>
+  <!-- Subtle pocket outline -->
+  <path d="M226 172 H256 V202 Q241 208 226 202 Z" fill="#D4C9B6" stroke="#B6A890" stroke-width="1"/>
+</svg>

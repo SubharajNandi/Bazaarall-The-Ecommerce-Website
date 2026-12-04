@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shopping Cart | Bazaarall</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/icons/bazaarall-logo.svg">
+
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/cart.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+    <a href="index.html" class="logo">Bazaarall</a>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="cart.html" class="active">Cart</a></li>
+        <li><a href="orders.html">Orders</a></li>
+        <li><a href="login.html">Login</a></li>
+    </ul>
+
+</nav>
+
+<!-- CART PAGE -->
+
+<section class="cart-page">
+
+    <h1>Your Shopping Cart</h1>
+
+    <div class="cart-container">
+
+        <!-- CART ITEMS -->
+
+        <div
+                id="cartContainer"
+                class="cart-items"
+        >
+
+            <!-- Items loaded dynamically -->
+
+        </div>
+
+        <!-- ORDER SUMMARY -->
+
+        <div class="cart-summary">
+
+            <h2>Order Summary</h2>
+
+            <div class="summary-row">
+                <span>Subtotal</span>
+                <span id="subtotal">
+                        ₹0
+                    </span>
+            </div>
+
+            <div class="summary-row">
+                <span>Shipping</span>
+                <span>
+                        ₹99
+                    </span>
+            </div>
+
+            <div class="summary-row">
+                <span>Tax</span>
+                <span>
+                        ₹50
+                    </span>
+            </div>
+
+            <div class="summary-total">
+                <span>Total</span>
+                <span id="cartTotal">
+                        ₹0
+                    </span>
+            </div>
+
+            <a href="checkout.html">
+
+                <button class="checkout-btn">
+                    Proceed To Checkout
+                </button>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2026 Bazaarall Marketplace.
+        All Rights Reserved.
+    </p>
+
+</footer>
+
+<script src="../js/api.js"></script>
+<script src="../js/cart.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#FAF9F6"/>
+      <stop offset="100%" stop-color="#ECE9E2"/>
+    </radialGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E5E3DD"/>
+      <stop offset="32%" stop-color="#FFFFFF"/>
+      <stop offset="72%" stop-color="#F1EFEA"/>
+      <stop offset="100%" stop-color="#D4D1C9"/>
+    </linearGradient>
+    <linearGradient id="topCap" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2D2D2B"/>
+      <stop offset="100%" stop-color="#171716"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <ellipse cx="200" cy="340" rx="88" ry="16" fill="url(#shadow)"/>
+  <!-- Main cylindrical chassis -->
+  <path d="M136 98 L136 322 C136 334, 264 334, 264 322 L264 98 Z" fill="url(#body)"/>
+  <!-- Bottom base ring -->
+  <path d="M136 312 C136 324, 264 324, 264 312 L264 324 C264 336, 136 336, 136 324 Z" fill="#C4C1B9"/>
+  <!-- Top grille ellipse -->
+  <ellipse cx="200" cy="98" rx="64" ry="18" fill="#DEDCD5"/>
+  <ellipse cx="200" cy="98" rx="52" ry="13" fill="url(#topCap)"/>
+  <!-- Concentric vent rings -->
+  <ellipse cx="200" cy="98" rx="38" ry="9" stroke="#3F3F3C" stroke-width="1.5"/>
+  <ellipse cx="200" cy="98" rx="24" ry="5.5" stroke="#3F3F3C" stroke-width="1.5"/>
+  <!-- Minimalist OLED status dot & display -->
+  <circle cx="200" cy="144" r="14" fill="#181817"/>
+  <circle cx="200" cy="144" r="10" stroke="#22C55E" stroke-width="1.8" opacity="0.85"/>
+  <text x="200" y="148" text-anchor="middle" fill="#FAFAF8" font-family="sans-serif" font-size="9" font-weight="600">08</text>
+  <!-- Micro perforation intake pattern (bottom half) -->
+  <g fill="#B6B3AA">
+    <circle cx="154" cy="212" r="2.1"/><circle cx="168" cy="215" r="2.1"/><circle cx="184" cy="217" r="2.1"/><circle cx="200" cy="218" r="2.1"/><circle cx="216" cy="217" r="2.1"/><circle cx="232" cy="215" r="2.1"/><circle cx="246" cy="212" r="2.1"/>
+    <circle cx="154" cy="228" r="2.1"/><circle cx="168" cy="231" r="2.1"/><circle cx="184" cy="233" r="2.1"/><circle cx="200" cy="234" r="2.1"/><circle cx="216" cy="233" r="2.1"/><circle cx="232" cy="231" r="2.1"/><circle cx="246" cy="228" r="2.1"/>
+    <circle cx="154" cy="244" r="2.1"/><circle cx="168" cy="247" r="2.1"/><circle cx="184" cy="249" r="2.1"/><circle cx="200" cy="250" r="2.1"/><circle cx="216" cy="249" r="2.1"/><circle cx="232" cy="247" r="2.1"/><circle cx="246" cy="244" r="2.1"/>
+    <circle cx="154" cy="260" r="2.1"/><circle cx="168" cy="263" r="2.1"/><circle cx="184" cy="265" r="2.1"/><circle cx="200" cy="266" r="2.1"/><circle cx="216" cy="265" r="2.1"/><circle cx="232" cy="263" r="2.1"/><circle cx="246" cy="260" r="2.1"/>
+    <circle cx="154" cy="276" r="2.1"/><circle cx="168" cy="279" r="2.1"/><circle cx="184" cy="281" r="2.1"/><circle cx="200" cy="282" r="2.1"/><circle cx="216" cy="281" r="2.1"/><circle cx="232" cy="279" r="2.1"/><circle cx="246" cy="276" r="2.1"/>
+    <circle cx="154" cy="292" r="2.1"/><circle cx="168" cy="295" r="2.1"/><circle cx="184" cy="297" r="2.1"/><circle cx="200" cy="298" r="2.1"/><circle cx="216" cy="297" r="2.1"/><circle cx="232" cy="295" r="2.1"/><circle cx="246" cy="292" r="2.1"/>
+  </g>
+</svg>

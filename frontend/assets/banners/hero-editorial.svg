@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" fill="none">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2EFE8"/>
+      <stop offset="100%" stop-color="#E5E0D5"/>
+    </linearGradient>
+    <linearGradient id="table" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DDD6C9"/>
+      <stop offset="100%" stop-color="#CFC6B5"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="75%" cy="18%" r="65%">
+      <stop offset="0%" stop-color="#FFFDF8" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#FFFDF8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="640" fill="url(#wall)"/>
+  <rect width="800" height="640" fill="url(#sun)"/>
+  <!-- Architectural shadow diagonal -->
+  <polygon points="0,0 320,0 120,640 0,640" fill="#D9D2C4" opacity="0.28"/>
+  <!-- Travertine table plane -->
+  <polygon points="0,440 800,390 800,640 0,640" fill="url(#table)"/>
+  <line x1="0" y1="440" x2="800" y2="390" stroke="#F6F3EC" stroke-width="2" opacity="0.7"/>
+  <!-- Minimalist ceramic vase -->
+  <ellipse cx="595" cy="432" rx="46" ry="10" fill="#000000" opacity="0.1"/>
+  <path d="M562 248 C552 292, 545 360, 558 424 C570 434, 620 434, 632 424 C645 360, 638 292, 628 248 Z" fill="#F4F1EA" stroke="#DCD5C7" stroke-width="1.5"/>
+  <ellipse cx="595" cy="248" rx="33" ry="8" fill="#E3DDD0"/>
+  <!-- Botanical stems -->
+  <path d="M590 248 Q572 178 545 125" stroke="#5D6E5C" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M598 248 Q616 170 645 118" stroke="#4D5E4C" stroke-width="2.5" stroke-linecap="round"/>
+  <ellipse cx="556" cy="146" rx="16" ry="7" transform="rotate(-35 556 146)" fill="#6C7F6A"/>
+  <ellipse cx="574" cy="184" rx="18" ry="8" transform="rotate(20 574 184)" fill="#586A56"/>
+  <ellipse cx="628" cy="154" rx="17" ry="7.5" transform="rotate(30 628 154)" fill="#6C7F6A"/>
+  <ellipse cx="614" cy="196" rx="15" ry="7" transform="rotate(-25 614 196)" fill="#586A56"/>
+  <!-- Stacked books -->
+  <ellipse cx="260" cy="466" rx="130" ry="14" fill="#000000" opacity="0.1"/>
+  <rect x="148" y="424" width="224" height="36" rx="3" fill="#2A2927"/>
+  <rect x="156" y="430" width="208" height="24" rx="2" fill="#F3EFE6"/>
+  <rect x="168" y="388" width="196" height="36" rx="3" fill="#C84B31"/>
+  <rect x="176" y="394" width="180" height="24" rx="2" fill="#F7F4EC"/>
+  <!-- Headphones resting on books -->
+  <path d="M210 340 C210 278, 326 278, 326 340" stroke="#1E1E1C" stroke-width="14" stroke-linecap="round"/>
+  <ellipse cx="212" cy="364" rx="20" ry="30" transform="rotate(-8 212 364)" fill="#292926"/>
+  <ellipse cx="324" cy="364" rx="20" ry="30" transform="rotate(8 324 364)" fill="#292926"/>
+  <!-- Amber serum bottle foreground -->
+  <ellipse cx="436" cy="472" rx="36" ry="9" fill="#000000" opacity="0.12"/>
+  <rect x="424" y="366" width="24" height="24" rx="3" fill="#1E1E1C"/>
+  <path d="M424 390 L408 408 L408 468 C408 474, 464 474, 464 468 L464 408 L448 390 Z" fill="#8C4214"/>
+  <rect x="412" y="418" width="48" height="40" rx="2" fill="#FAF8F3"/>
+  <rect x="418" y="428" width="26" height="4" rx="1" fill="#1E1E1C"/>
+  <rect x="418" y="438" width="34" height="3" rx="1" fill="#9A968D"/>
+</svg>

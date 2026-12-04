@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#FAF9F6"/>
+      <stop offset="100%" stop-color="#ECE9E2"/>
+    </radialGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F4"/>
+      <stop offset="100%" stop-color="#EAE4D7"/>
+    </linearGradient>
+    <linearGradient id="spine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A63820"/>
+      <stop offset="50%" stop-color="#C84B31"/>
+      <stop offset="100%" stop-color="#9A331C"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <ellipse cx="204" cy="338" rx="92" ry="14" fill="url(#shadow)"/>
+  <!-- Page block (right edge) -->
+  <polygon points="274,88 290,98 290,316 274,326" fill="#F5F2EB" stroke="#D5CFC2" stroke-width="1"/>
+  <line x1="278" y1="95" x2="278" y2="319" stroke="#E0D9CA" stroke-width="1"/>
+  <line x1="283" y1="98" x2="283" y2="316" stroke="#E0D9CA" stroke-width="1"/>
+  <!-- Spine -->
+  <path d="M116 92 C116 86, 134 84, 138 86 L138 328 C134 330, 116 326, 116 320 Z" fill="url(#spine)"/>
+  <!-- Hardcover front -->
+  <rect x="136" y="86" width="142" height="242" rx="3" fill="url(#cover)" stroke="#DDD6C7" stroke-width="1.5"/>
+  <!-- Minimalist geometric atom/orbit emblem -->
+  <circle cx="207" cy="186" r="36" stroke="#C84B31" stroke-width="1.5" opacity="0.85"/>
+  <circle cx="207" cy="186" r="20" stroke="#181817" stroke-width="1.5" opacity="0.65"/>
+  <circle cx="207" cy="186" r="5" fill="#C84B31"/>
+  <circle cx="238" cy="168" r="3.5" fill="#181817"/>
+  <!-- Minimal typography bands -->
+  <rect x="164" y="114" width="86" height="7" rx="2" fill="#181817"/>
+  <rect x="178" y="128" width="58" height="4" rx="2" fill="#78756E"/>
+  <rect x="172" y="264" width="70" height="4" rx="2" fill="#78756E"/>
+  <rect x="186" y="276" width="42" height="3.5" rx="2" fill="#A8A49B"/>
+</svg>
