@@ -1,0 +1,34 @@
+{
+  "name": "bazaarall-ecommerce",
+  "version": "1.0.0",
+  "description": "Full Stack E-Commerce Marketplace built using Node.js, Express.js, MongoDB, HTML, CSS and JavaScript.",
+  "main": "backend/server.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js"
+  },
+  "keywords": [
+    "ecommerce",
+    "marketplace",
+    "nodejs",
+    "mongodb",
+    "express",
+    "javascript"
+  ],
+  "author": "Subharaj",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.0",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.16.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
